@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  :sunglasses: About Me:
 <br>Open‑source contributions in **GSSoC** and **NSoc**, plus building a **Banking Backend** project.  <br><br>Full‑stack web apps, backend services, and open‑source projects.  <br><br>Improving scalability, database schema design, and deployment workflows.  <br><br>Next.js, Node.js, MongoDB, and responsive UI/UX design.  <br><br>Web development workflows, backend debugging, or GitHub project setup.  <br><br>I love experimenting with modern CSS tricks to make layouts more interactive and engaging.  
 
 
